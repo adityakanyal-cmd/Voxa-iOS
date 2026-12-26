@@ -1,0 +1,18 @@
+name: Voxa
+options:
+  bundleIdPrefix: com.aditya
+  deploymentTarget:
+    iOS: "26.0"
+
+targets:
+  Voxa:
+    type: application
+    platform: iOS
+    sources:
+      - path: Voxa
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.aditya.Voxa
+        SWIFT_VERSION: "6.0"
+        INFOPLIST_FILE: Voxa/Info.plist
+        CODE_SIGNING_ALLOWED: NO
