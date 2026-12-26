@@ -1,7 +1,7 @@
 import AlarmKit
 import Foundation
 
-nonisolated struct VoxaAlarmMetadata: AlarmMetadata {
+struct VoxaAlarmMetadata: AlarmMetadata {
     let label: String
     let wakeUpPhrase: String
 }

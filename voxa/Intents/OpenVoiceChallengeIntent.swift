@@ -1,6 +1,10 @@
 import AlarmKit
 import AppIntents
 import Foundation
+import Observation
+import AlarmKit
+import AppIntents
+import Foundation
 
 struct OpenVoiceChallengeIntent: LiveActivityIntent {
     static var title: LocalizedStringResource = "Speak Wake-Up Phrase"
