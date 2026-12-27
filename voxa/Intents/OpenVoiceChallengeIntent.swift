@@ -7,8 +7,8 @@ import AppIntents
 import Foundation
 
 struct OpenVoiceChallengeIntent: LiveActivityIntent {
-    static var title: LocalizedStringResource = "Speak Wake-Up Phrase"
-    static var openAppWhenRun: Bool = true
+    static let title: LocalizedStringResource = "Speak Wake-Up Phrase"
+    static let openAppWhenRun: Bool = true
 
     @Parameter(title: "Alarm ID")
     var alarmID: String
