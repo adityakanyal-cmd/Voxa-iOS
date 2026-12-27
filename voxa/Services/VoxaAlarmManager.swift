@@ -1,4 +1,4 @@
-import AlarmKit
+@preconcurrency import AlarmKit
 import SwiftUI
 
 @MainActor
